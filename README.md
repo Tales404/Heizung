@@ -4,6 +4,20 @@
 
 Diese Fallstudie erfasst den Vergleich früher dokumentierter Einstellungen mit einer Bestandsaufnahme am 20.12.2026 bei einer Anlage mit Bosch CW 400, zwei Heizkreisen und Wärmepumpe. Die früheren Werte dienen als Vergleichsstand. Das Datum der früheren Einstellung ist nicht überliefert. Die aktuellen Werte stammen unmittelbar aus den Anzeigen, sofern sie nicht ausdrücklich als offen markiert sind.
 
+## Mit Claude und ChatGPT arbeiten
+
+`README.md` ist das gemeinsame Protokoll. Die [Arbeitsanweisung für Agenten](AGENTS.md) beschreibt, wie neue Messwerte, Entscheidungen und Quellen nachvollziehbar eingetragen werden. [CLAUDE.md](CLAUDE.md) bindet dieselbe Anweisung für Claude Code ein.
+
+**Startprompt für eine neue Unterhaltung:**
+
+> Öffne das öffentliche Repository https://github.com/Tales404/Heizung und lies die aktuelle README.md sowie AGENTS.md. Nutze die dokumentierten Einstellungen als Ausgangspunkt für unsere Heizungsanalyse. Nenne die offenen Punkte und führe meine neuen Fotos oder Messwerte mit dem bisherigen Stand zusammen. Wenn ich eine Änderung im Repository beauftrage, aktualisiere die betroffenen Abschnitte samt Prüfprotokoll. Bei fehlenden Schreibrechten formuliere einen konkreten Änderungsvorschlag oder eröffne nach Möglichkeit einen Pull Request über einen Fork.
+
+In Claude Code und Codex kann das Repository ausgecheckt bzw. als Projekt geöffnet werden. In ChatGPT oder Claude im Browser lässt sich je nach verfügbarem GitHub-Zugang der Repository-Link direkt lesen. Falls der Agent den Link nicht öffnen kann, die beiden Markdown-Dateien herunterladen und der Unterhaltung beifügen.
+
+Das öffentliche Repository ist lesbar. Für direkte gemeinsame Commits benötigt der jeweilige GitHub-Account Schreibrechte und gegebenenfalls eine Freigabe in seiner eigenen Agentenverbindung. Über Forks und Pull Requests können auch Beiträge ohne direkten Schreibzugriff vorgeschlagen werden. [GitHub – Zusammenarbeit mit Pull Requests](https://docs.github.com/en/pull-requests/reference/pull-requests)
+
+Referenzen zur Projektanbindung: [OpenAI – AGENTS.md in Codex](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex), [Anthropic – gemeinsame Projektanweisungen](https://code.claude.com/docs/en/memory#share-one-file-with-other-coding-tools).
+
 ## 1. Ergebnis und offene Entscheidungen
 
 Es wurden sechs Unterschiede bei gespeicherten Einstellungen festgestellt. Die Heizkurven und Heizzeitprogramme beider Heizkreise entsprechen dem früheren Stand. Die Wärmepumpe ist im Bosch-Hybridsystem eingebunden und wurde im Infomenü als aktiver Wärmeerzeuger ausgewiesen.

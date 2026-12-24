@@ -39,7 +39,7 @@ Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat,
 
 **Noch zu erheben**
 
-- Hybrid: Geräuscharmen Betrieb, mögliche Abschaltzeiten und Modultyp prüfen. Am 24.12.2026 abgelesen: parallel, Bivalenztemperatur 10 °C, Warmwasser Komfort (Abschnitt 7).
+- Hybrid: Modultyp und tatsächlichen Parallelbetrieb prüfen. Am 24.12.2026 abgelesen: parallel, Bivalenztemperatur 10 °C, Warmwasser Komfort, geräuscharmer Betrieb aus (Abschnitt 7).
 - Das tatsächlich gespeicherte Warmwasser-Zeitprogramm und die Zirkulationszeiten einschließlich des Wochenendes.
 - Bei Bedarf Trinkwarmwasserspeicher (Modell, Volumen), Temperatur am Speicherausgang und Zirkulationsrücklauf, Anlagengröße und Nutzungsart, um die Trinkwasserhygiene zu beurteilen.
 - Bei erneuter Auffälligkeit: Diagnose der tatsächlichen Wärmepumpenleistung, Vor- und Rücklauf und etwaiger Störungen.
@@ -229,7 +229,7 @@ Quelle ist das Foto des CW 400 unter **Servicemenü → Einstellungen Hybrid**. 
 |---|---|
 | Regelungsstrategie | **parallel** |
 | Bivalenztemperatur | **10 °C** |
-| Geräuscharmer Betrieb | Untermenü vorhanden. Betriebsart sowie mögliche Start- und Endzeiten noch offen. |
+| Geräuscharmer Betrieb | **Aus** laut Foto vom 24.12.2026. Keine Start- oder Endzeit eingeblendet. |
 | Warmwasser | **Komfort** |
 | Hybridmodul | Typ noch zu bestätigen. Die folgenden Funktionsbeschreibungen beziehen sich auf das Bosch MH 200. |
 | Tatsächlicher Parallelbetrieb | Gleichzeitiger Betrieb von Kompressor und Brenner zum Ablesezeitpunkt offen. |
@@ -240,7 +240,9 @@ Quelle ist das Foto des CW 400 unter **Servicemenü → Einstellungen Hybrid**. 
 
 **Warmwasser.** In der Kombination „parallel“ und „Komfort“ übernimmt laut Bosch MH 200 im Normalbetrieb der Kessel die Warmwasserbereitung unabhängig von der Bivalenztemperatur. Kesselbetrieb während einer Speicherladung ist daher mit aktiver Wärmepumpe für die Raumheizung vereinbar. [Bosch MH 200, Seiten 4 und 10](https://bosch-de-de.boschhc-documents.com/download/file/file/6721826270.pdf#page=10)
 
-**Noch zu klären.** Im Untermenü „Geräuscharmer Betrieb“ Betriebsart und gegebenenfalls Uhrzeiten ablesen. Für den Nachweis des gleichzeitigen Heizbetriebs möglichst zeitnah Kompressor- und Brennerstatus, Betriebszweck (Heizen oder Warmwasser), Außentemperatur und Vorlauf-Soll/Ist erfassen. Der frühere Hinweis auf einen Wechsel von alternativ zu parallel ist bislang unbelegt.
+**Geräuscharmer Betrieb.** Die Anzeige „Betriebsart → Aus“ bezieht sich auf den geräuscharmen Betrieb. Die Wärmepumpe darf nach der Hybridstrategie arbeiten. Ob ihr Kompressor während der Aufnahme lief, bleibt offen. [Bosch MH 200, Seite 5](https://bosch-de-de.boschhc-documents.com/download/file/file/6721826270.pdf#page=5)
+
+**Noch zu klären.** Für den Nachweis des gleichzeitigen Heizbetriebs möglichst zeitnah Kompressor- und Brennerstatus, Betriebszweck (Heizen oder Warmwasser), Außentemperatur und Vorlauf-Soll/Ist erfassen. Der frühere Hinweis auf einen Wechsel von alternativ zu parallel ist bislang unbelegt.
 
 ## 8. Wiederfinden der Einstellungen am Gerät
 
@@ -276,6 +278,7 @@ Die angezeigten Menüeinträge hängen von den eingebundenen Komponenten und Sof
 | 24.12.2026 | HK1 – Nachtabsenkung als Test vereinbart | „Reduzierter Betrieb unter“ von 2 auf 5 °C geplant, um die nächtliche Auskühlung zu verringern. Bestätigung am Gerät offen. |
 | 24.12.2026 | HK2 – Warmwasservorrang beobachtet | Vorlauf-Soll 0 °C, Ist 38 °C, Raumsoll 23 °C, Status Heizen. Folgefoto zeigt Pumpe aus, Pumpenstatus WW-Vor. und Mischer 0 %. Wiederanlauf nach der Speicherladung offen. |
 | 24.12.2026 | Servicemenü → Einstellungen Hybrid abgelesen | Parallel, Bivalenztemperatur 10 °C, Warmwasser Komfort. Geräuscharmer Betrieb als Untermenü vorhanden. Erstablesung, keine Umstellung belegt. |
+| 24.12.2026 | Hybrid → Geräuscharmer Betrieb geprüft | Betriebsart Aus. Keine zeitgesteuerte Drosselung oder Abschaltung der Wärmepumpe über diese Funktion. Erstablesung, keine Änderung vorgenommen. |
 
 Bei späteren Änderungen Datum, vorherigen Wert, neuen Wert, Grund und anschließenden Fotobeleg in diesem Protokoll ergänzen. Zählerstände für Strom, Wärme und Betriebsstunden mit ihrem Ablesedatum aufnehmen. Für einen späteren Vergleich sollten sie möglichst denselben Berichtszeitraum abdecken.
 

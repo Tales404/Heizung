@@ -39,7 +39,7 @@ Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat,
 
 **Noch zu erheben**
 
-- Hybrid: Regelungsstrategie, Bivalenztemperatur (falls verfügbar), weitere Umschalt- und Sperrbedingungen sowie Steuerungsmodul.
+- Hybrid: Geräuscharmen Betrieb, mögliche Abschaltzeiten und Modultyp prüfen. Am 24.12.2026 abgelesen: parallel, Bivalenztemperatur 10 °C, Warmwasser Komfort (Abschnitt 7).
 - Das tatsächlich gespeicherte Warmwasser-Zeitprogramm und die Zirkulationszeiten einschließlich des Wochenendes.
 - Bei Bedarf Trinkwarmwasserspeicher (Modell, Volumen), Temperatur am Speicherausgang und Zirkulationsrücklauf, Anlagengröße und Nutzungsart, um die Trinkwasserhygiene zu beurteilen.
 - Bei erneuter Auffälligkeit: Diagnose der tatsächlichen Wärmepumpenleistung, Vor- und Rücklauf und etwaiger Störungen.
@@ -73,7 +73,7 @@ Im Automatikbetrieb gilt die Schwelle für HK1 täglich von **22:30 bis 05:00 Uh
 | Zwischen 5 und 7 °C | Heizpause | Heizpause | Reduziert |
 | Über 7 °C | Heizpause | Heizpause | Heizpause |
 
-Ziel ist, die Heizkörperräume in kühlen Nächten weniger auskühlen zu lassen. Im reduzierten Betrieb gilt der Raumsollwert 19 °C. Von 05:00 bis 22:30 Uhr gilt beim Heizen weiterhin 23 °C. Der Frostschutz greift separat. Die Schwelle gilt nur für die Heizkörper. Die Bivalenztemperatur für den Hybridbetrieb ist weiterhin offen. [Bosch CW 400, Absenkarten, Seite 21](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=21)
+Ziel ist, die Heizkörperräume in kühlen Nächten weniger auskühlen zu lassen. Im reduzierten Betrieb gilt der Raumsollwert 19 °C. Von 05:00 bis 22:30 Uhr gilt beim Heizen weiterhin 23 °C. Der Frostschutz greift separat. Die Schwelle gilt nur für die Heizkörper. Die separate Bivalenztemperatur des Hybridsystems liegt bei 10 °C (Abschnitt 7). [Bosch CW 400, Absenkarten, Seite 21](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=21)
 
 **Prüfung:** Unter Servicemenü → Einstellungen Heizung → Heizkreis 1 bei „Absenkart“ den Eintrag „Außen“ und bei „Reduzierter Betrieb unter“ den gespeicherten Wert ablesen. Nach Bestätigung die Morgentemperatur eines Heizkörperraums kurz vor 05:00 Uhr und nach Heizbeginn bei vergleichbaren Nächten mit 2 bis 5 °C Außentemperatur vergleichen.
 
@@ -125,6 +125,8 @@ Die beiden Sollwerte liegen jetzt 3 K auseinander, zuvor waren es 0,5 K. Die tat
 | Absenken bei 20 °C Raumsoll | **ca. 37 °C Soll** | Unbestätigte Schätzung bei gleicher gedämpfter Außentemperatur und gleicher Wirkung je Grad. Rechnung 43 − (23 − 20) × 2 = 37 °C. |
 
 Die Schätzung beruht auf einem einzigen beobachteten Temperaturschritt. Außentemperatur und tatsächlicher Nachtvorlauf zum Test fehlen. Die Heizkurve 30/45 °C allein liefert keinen festen Nachtwert.
+
+**Zwischenablesung am 24.12.2026.** Der CW 400 zeigte im Heizbetrieb bei 23 °C Raumsoll einen Vorlauf-Sollwert von 0 °C und 38 °C Ist. Das Folgefoto belegt Warmwasservorrang (WW-Vor.), Pumpe aus und Mischer 0 %. Diese Heizpause ist getrennt von der Nachtabsenkung zu bewerten. [Bosch CW 400, Pumpenstatus auf Seite 28](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=28)
 
 **Auswertung beim nächsten Ablesen**
 
@@ -219,18 +221,26 @@ Der CW 400 erkennt das Hybridsystem und weist die Wärmepumpe als aktiven Wärme
 
 \* Summen der Stunden/Starts und Quotienten sind aus den angezeigten Werten berechnet. Der Bezugsbeginn der Zähler ist unbekannt. Die Arbeitszahl bezieht sich auf den vom Regler erfassten kumulierten Zeitraum. Ob es sich um ein vollständiges Kalenderjahr handelt, ist unbekannt. Die Art der Messung oder Schätzung muss anhand des konkreten Hybridmoduls geprüft werden. Die Daten lassen sich bei einer späteren Ablesung direkt vergleichen.
 
-### Noch zu prüfen – Hybridsteuerung
+### Hybridsteuerung am 24.12.2026
+
+Quelle ist das Foto des CW 400 unter **Servicemenü → Einstellungen Hybrid**. Es zeigt die gesamte Übersicht. Für frühere Hybridwerte fehlt ein Vergleichsbeleg.
 
 | Einstellung / Diagnose | Stand |
 |---|---|
-| Regelungsstrategie (z. B. Außentemperatur alternativ/parallel, Wärmepumpe bevorzugt, nur Kessel – abhängig vom Modul) | Offen |
-| Bivalenztemperatur | Offen, sofern die gewählte Strategie diesen Punkt anbietet |
-| Geräuscharmer Betrieb und mögliche WP-Abschaltzeiten | Offen |
-| Warmwasserkomfort (Eco/Komfort, falls vorhanden) | Offen |
+| Regelungsstrategie | **parallel** |
+| Bivalenztemperatur | **10 °C** |
+| Geräuscharmer Betrieb | Untermenü vorhanden. Betriebsart sowie mögliche Start- und Endzeiten noch offen. |
+| Warmwasser | **Komfort** |
+| Hybridmodul | Typ noch zu bestätigen. Die folgenden Funktionsbeschreibungen beziehen sich auf das Bosch MH 200. |
+| Tatsächlicher Parallelbetrieb | Gleichzeitiger Betrieb von Kompressor und Brenner zum Ablesezeitpunkt offen. |
 | Wärmepumpenleistung, Vor-/Rücklauf, Freigaben, ggf. Störungen | Offen |
 | Energetische/wirtschaftliche Umschaltbedingungen und Tarife, sofern die Regelung diese verwendet | Offen |
 
-Die konkrete Regelungsstrategie ist entscheidend für die Zusammenarbeit von Wärmepumpe und Kessel. Die Bivalenztemperatur bezeichnet bei den außentemperaturabhängigen Strategien den Umschalt- bzw. Zuschaltpunkt des konventionellen Wärmeerzeugers. Die genaue Auswahl hängt von Gerät, Modultyp und Anlagenkonfiguration ab. [Bosch MH 200, Bivalenztemperatur und Regelungsstrategie](https://bosch-de-de.boschhc-documents.com/download/file/file/6721826270.pdf#page=4)
+**Raumheizung.** Oberhalb von 10 °C Außentemperatur übernimmt im regulären Parallelbetrieb die Wärmepumpe allein. Unterhalb von 10 °C kann der Kessel unterstützen, wenn die Wärmepumpe den Bedarf länger als eine halbe Stunde nicht deckt. Kann sie die geforderte Vorlauftemperatur wegen ihrer Einsatzgrenzen nicht erreichen, kann der Kessel sofort hinzukommen. Bei der alternativen Strategie würde unterhalb der Schwelle der Kessel allein übernehmen. [Bosch MH 200, Seiten 3–4](https://bosch-de-de.boschhc-documents.com/download/file/file/6721826270.pdf#page=4)
+
+**Warmwasser.** In der Kombination „parallel“ und „Komfort“ übernimmt laut Bosch MH 200 im Normalbetrieb der Kessel die Warmwasserbereitung unabhängig von der Bivalenztemperatur. Kesselbetrieb während einer Speicherladung ist daher mit aktiver Wärmepumpe für die Raumheizung vereinbar. [Bosch MH 200, Seiten 4 und 10](https://bosch-de-de.boschhc-documents.com/download/file/file/6721826270.pdf#page=10)
+
+**Noch zu klären.** Im Untermenü „Geräuscharmer Betrieb“ Betriebsart und gegebenenfalls Uhrzeiten ablesen. Für den Nachweis des gleichzeitigen Heizbetriebs möglichst zeitnah Kompressor- und Brennerstatus, Betriebszweck (Heizen oder Warmwasser), Außentemperatur und Vorlauf-Soll/Ist erfassen. Der frühere Hinweis auf einen Wechsel von alternativ zu parallel ist bislang unbelegt.
 
 ## 8. Wiederfinden der Einstellungen am Gerät
 
@@ -264,6 +274,8 @@ Die angezeigten Menüeinträge hängen von den eingebundenen Komponenten und Sof
 | 20.12.2026 | Aktuelle Dokumentation angelegt | Noch keine Korrektur der sechs gespeicherten Unterschiede bestätigt |
 | 24.12.2026 | HK2 – Betreiber bestätigt laufenden Test im Wohnzimmer | Heizen 22 → 23 °C, Absenken 21,5 → 20 °C. Kurve 30/45 °C und maximaler Vorlauf 45 °C beibehalten. Gültig bis zur nächsten bestätigten Änderung. Nachtvorlauf noch offen. |
 | 24.12.2026 | HK1 – Nachtabsenkung als Test vereinbart | „Reduzierter Betrieb unter“ von 2 auf 5 °C geplant, um die nächtliche Auskühlung zu verringern. Bestätigung am Gerät offen. |
+| 24.12.2026 | HK2 – Warmwasservorrang beobachtet | Vorlauf-Soll 0 °C, Ist 38 °C, Raumsoll 23 °C, Status Heizen. Folgefoto zeigt Pumpe aus, Pumpenstatus WW-Vor. und Mischer 0 %. Wiederanlauf nach der Speicherladung offen. |
+| 24.12.2026 | Servicemenü → Einstellungen Hybrid abgelesen | Parallel, Bivalenztemperatur 10 °C, Warmwasser Komfort. Geräuscharmer Betrieb als Untermenü vorhanden. Erstablesung, keine Umstellung belegt. |
 
 Bei späteren Änderungen Datum, vorherigen Wert, neuen Wert, Grund und anschließenden Fotobeleg in diesem Protokoll ergänzen. Zählerstände für Strom, Wärme und Betriebsstunden mit ihrem Ablesedatum aufnehmen. Für einen späteren Vergleich sollten sie möglichst denselben Berichtszeitraum abdecken.
 

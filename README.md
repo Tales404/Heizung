@@ -1,6 +1,8 @@
 # Bosch CW 400 – Hybridheizung: öffentliches Erfahrungs- und Einstellungsprotokoll
 
-**Aktueller Teststand vom 24.12.2026 · HK2 Fußbodenheizung**
+**Teststand vom 24.12.2026 · HK1 Heizkörper und HK2 Fußbodenheizung**
+
+Für die Heizkörper ist **„Reduzierter Betrieb unter 5 °C“** als Test vereinbart. Zuletzt am Gerät abgelesen wurden 2 °C. Die Bestätigung der Umstellung steht aus. [Nachtbetrieb in Abschnitt 3](#3-heizkreis-1--heizkörper)
 
 Für den Heizkreis „Fußboden“ gelten **23 °C Heizen und 20 °C Absenken**, bis der Betreiber eine neue Einstellung bestätigt. Der Test hat kein festes Enddatum. Bei künftigen Vergleichen diesen Stand verwenden und den früheren Fotovergleich als Verlauf erhalten. [Test und Messwerte in Abschnitt 4](#4-heizkreis-2--fußbodenheizung)
 
@@ -57,6 +59,25 @@ Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat,
 | Warmwasser | Temperaturstufen, eigenes Zeitprogramm, thermische Desinfektion und Zirkulationsfunktion im Regler verfügbar |
 
 ## 3. Heizkreis 1 – Heizkörper
+
+### Vereinbarter Test vom 24.12.2026
+
+Der Betreiber möchte die Schwelle für den reduzierten Nachtbetrieb von **2 auf 5 °C** anheben. Die ältere Zusammenfassung nennt 7 °C. Die 5 °C sind der vereinbarte Testwert. Als zuletzt am Gerät bestätigter Wert gelten bis zur Rückmeldung weiterhin 2 °C (Foto vom 20.12.2026).
+
+Im Automatikbetrieb gilt die Schwelle für HK1 täglich von **22:30 bis 05:00 Uhr**. Mit 5 °C würde der Regler je nach gedämpfter Außentemperatur so arbeiten:
+
+| Gedämpfte Außentemperatur nachts | Mit 2 °C bisher | Mit 5 °C im Test | Mit 7 °C früher |
+|---|---|---|---|
+| Unter 2 °C | Reduziert | Reduziert | Reduziert |
+| Zwischen 2 und 5 °C | Heizpause | **Reduziert** | Reduziert |
+| Zwischen 5 und 7 °C | Heizpause | Heizpause | Reduziert |
+| Über 7 °C | Heizpause | Heizpause | Heizpause |
+
+Ziel ist, die Heizkörperräume in kühlen Nächten weniger auskühlen zu lassen. Im reduzierten Betrieb gilt der Raumsollwert 19 °C. Von 05:00 bis 22:30 Uhr gilt beim Heizen weiterhin 23 °C. Der Frostschutz greift separat. Die Schwelle gilt nur für die Heizkörper. Die Bivalenztemperatur für den Hybridbetrieb ist weiterhin offen. [Bosch CW 400, Absenkarten, Seite 21](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=21)
+
+**Prüfung:** Unter Servicemenü → Einstellungen Heizung → Heizkreis 1 bei „Absenkart“ den Eintrag „Außen“ und bei „Reduzierter Betrieb unter“ den gespeicherten Wert ablesen. Nach Bestätigung die Morgentemperatur eines Heizkörperraums kurz vor 05:00 Uhr und nach Heizbeginn bei vergleichbaren Nächten mit 2 bis 5 °C Außentemperatur vergleichen.
+
+### Bestandsaufnahme vom 20.12.2026
 
 | Einstellung | Früher | Stand 20.12.2026 | Ergebnis |
 |---|---|---|---|
@@ -242,6 +263,7 @@ Die angezeigten Menüeinträge hängen von den eingebundenen Komponenten und Sof
 | 20.12.2026 | Hybrid-Infomenü geprüft | Wärmepumpe als aktiver Wärmeerzeuger ausgewiesen, Zählerstände dokumentiert |
 | 20.12.2026 | Aktuelle Dokumentation angelegt | Noch keine Korrektur der sechs gespeicherten Unterschiede bestätigt |
 | 24.12.2026 | HK2 – Betreiber bestätigt laufenden Test im Wohnzimmer | Heizen 22 → 23 °C, Absenken 21,5 → 20 °C. Kurve 30/45 °C und maximaler Vorlauf 45 °C beibehalten. Gültig bis zur nächsten bestätigten Änderung. Nachtvorlauf noch offen. |
+| 24.12.2026 | HK1 – Nachtabsenkung als Test vereinbart | „Reduzierter Betrieb unter“ von 2 auf 5 °C geplant, um die nächtliche Auskühlung zu verringern. Bestätigung am Gerät offen. |
 
 Bei späteren Änderungen Datum, vorherigen Wert, neuen Wert, Grund und anschließenden Fotobeleg in diesem Protokoll ergänzen. Zählerstände für Strom, Wärme und Betriebsstunden mit ihrem Ablesedatum aufnehmen. Für einen späteren Vergleich sollten sie möglichst denselben Berichtszeitraum abdecken.
 

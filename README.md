@@ -1,8 +1,10 @@
 # Bosch CW 400 – Hybridheizung: öffentliches Erfahrungs- und Einstellungsprotokoll
 
-**Bestandsaufnahme vom 20.12.2026 · Betreiberprüfung am Gerät**
+**Aktueller Teststand vom 24.12.2026 · HK2 Fußbodenheizung**
 
-Diese Fallstudie erfasst den Vergleich früher dokumentierter Einstellungen mit einer Bestandsaufnahme am 20.12.2026 bei einer Anlage mit Bosch CW 400, zwei Heizkreisen und Wärmepumpe. Die früheren Werte dienen als Vergleichsstand. Das Datum der früheren Einstellung ist nicht überliefert. Die aktuellen Werte stammen unmittelbar aus den Anzeigen, sofern sie nicht ausdrücklich als offen markiert sind.
+Für den Heizkreis „Fußboden“ gelten **23 °C Heizen und 20 °C Absenken**, bis der Betreiber eine neue Einstellung bestätigt. Der Test hat kein festes Enddatum. Bei künftigen Vergleichen diesen Stand verwenden und den früheren Fotovergleich als Verlauf erhalten. [Test und Messwerte in Abschnitt 4](#4-heizkreis-2--fußbodenheizung)
+
+Diese Fallstudie erfasst den Vergleich früher dokumentierter Einstellungen mit einer Bestandsaufnahme am 20.12.2026 bei einer Anlage mit Bosch CW 400, zwei Heizkreisen und Wärmepumpe. Die früheren Werte dienen als Vergleichsstand. Das Datum der früheren Einstellung ist nicht überliefert. Die Bestandsaufnahme vom 20.12.2026 beruht auf Geräteanzeigen. Spätere Betreiberangaben sind separat datiert.
 
 ## Mit Claude und ChatGPT arbeiten
 
@@ -31,7 +33,7 @@ Es wurden sechs Unterschiede bei gespeicherten Einstellungen festgestellt. Die H
 | Warmwasser | Betriebsart | Immer an – Warmwasser | **Eigenes Zeitprogramm** |
 | Warmwasser | Thermische Desinfektion, Start | Automatisch | **Manuell** |
 
-Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat, sind unbekannt. Die Unterschiede ergeben sich aus dem Abgleich mit der früheren Zusammenfassung. Die sechs abweichenden Werte wurden beim heutigen Ablesen noch nicht korrigiert. Beim Heizkörperkreis wurde im Gespräch die Rückkehr zum Automatikbetrieb angeleitet, danach zeigte die Standardanzeige `HK1: auto`.
+Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat, sind unbekannt. Die Unterschiede ergeben sich aus dem Abgleich mit der früheren Zusammenfassung. Die sechs abweichenden Werte wurden beim Ablesen am 20.12.2026 noch nicht korrigiert. Beim Heizkörperkreis wurde im Gespräch die Rückkehr zum Automatikbetrieb angeleitet, danach zeigte die Standardanzeige `HK1: auto`.
 
 **Noch zu erheben**
 
@@ -78,6 +80,39 @@ Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat,
 
 ## 4. Heizkreis 2 – Fußbodenheizung
 
+### Laufender Test vom 24.12.2026
+
+Der Betreiber bestätigt beide eingestellten Raumsollwerte am Bosch. Das Heizprogramm und die Heizkurve gelten laut letztem Abgleich weiter. Der Versuch soll zeigen, ob das Wohnzimmer mit Fliesenboden und großer Fensterfront tagsüber warm genug wird und wie stark es nachts auskühlt.
+
+| Einstellung HK2 | Foto vom 20.12.2026 | Aktueller Teststand |
+|---|---|---|
+| Heizen, Mo–So 05:00–23:00 | 22 °C | **23 °C** |
+| Absenken, Mo–So 23:00–05:00 | 21,5 °C | **20 °C** |
+| Fußpunkt / Endpunkt | 30 / 45 °C | 30 / 45 °C |
+| Maximaler Vorlauf | 45 °C | 45 °C |
+| Absenkart | Reduzierter Betrieb | Reduzierter Betrieb |
+
+Die beiden Sollwerte liegen jetzt 3 K auseinander, zuvor waren es 0,5 K. Die tatsächliche nächtliche Abkühlung bleibt zu messen. Die diskutierte Variante 22,5 °C zum Heizen und 21,5 °C zum Absenken war ein Vorschlag. Der bestätigte Teststand bleibt auch nach dem ersten Testtag maßgeblich.
+
+**Beobachtungen laut Betreiber.** Nach Heizbeginn gegen 10 Uhr stieg die Wohnzimmertemperatur zunächst auf 21,2 °C. Als bisherige Obergrenze wurden etwa 21,9 °C genannt. Der Boden fühlte sich lauwarm an. Die konkrete Einstellung am separaten Wandthermostat lag der Angabe zufolge bei 22 oder 23 °C. Der Bosch-Raumeinfluss war bei der Bestandsaufnahme aus. Der Sollwert am Regler verschiebt die Heizkurve, die tatsächliche Raumtemperatur kann davon abweichen.
+
+| HK2 – Vorlauf | Wert | Quelle und Einordnung |
+|---|---:|---|
+| Heizen bei 22 °C Raumsoll | 41 °C Soll | Ausgangswert laut Betreiber |
+| Heizen bei 23 °C Raumsoll | 43 °C Soll | Gemeldeter Anstieg um 2 K |
+| Während des Aufheizens | 41,0 → 41,5 → 41,6 °C | Ansteigende Anzeige laut Betreiber, als Vorlauf-Ist interpretiert |
+| Absenken bei 20 °C Raumsoll | **ca. 37 °C Soll** | Unbestätigte Schätzung bei gleicher gedämpfter Außentemperatur und gleicher Wirkung je Grad. Rechnung 43 − (23 − 20) × 2 = 37 °C. |
+
+Die Schätzung beruht auf einem einzigen beobachteten Temperaturschritt. Außentemperatur und tatsächlicher Nachtvorlauf zum Test fehlen. Die Heizkurve 30/45 °C allein liefert keinen festen Nachtwert.
+
+**Auswertung beim nächsten Ablesen**
+
+1. Nach 23 Uhr unter Servicemenü → Diagnose → Monitorwerte → Heizkreis 2 den Status „Absenken“, den Raum-Sollwert 20 °C sowie Vorlauf-Soll und Vorlauf-Ist prüfen. Uhrzeit und Außentemperatur mit erfassen.
+2. Wohnzimmer- und Außentemperatur kurz vor 05:00 Uhr, gegen 10 Uhr und am späten Nachmittag vergleichen. Dazu den Sollwert am Wandthermostat und die Temperaturen der übrigen Räume mit Fußbodenheizung aufschreiben.
+3. Bleibt allein das Wohnzimmer bei anhaltender Wärmeanforderung zu kühl, die Durchflüsse der Wohnzimmerkreise in l/min, Vor- und Rücklauf am Verteiler sowie die Fliesentemperatur in der Raummitte und vor der Fensterfront erfassen. Ob die Heizkurve angepasst werden sollte, bleibt bis zum Vergleich offen.
+
+### Frühere Bestandsaufnahme vom 20.12.2026
+
 | Einstellung | Früher | Stand 20.12.2026 | Ergebnis |
 |---|---|---|---|
 | Raum-Sollwert Heizen | 22 °C | 22 °C | Entspricht |
@@ -100,7 +135,7 @@ Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat,
 | Warmwasservorrang | — | Ja | Ergänzend erfasst |
 | Sichtbar in Standardanzeige | — | Ja | Ergänzend erfasst |
 
-Alle dokumentierten früheren Werte der Fußbodenheizung wurden bestätigt. Der Soll-Grenzwert von 45 °C wurde abgelesen. Die hydraulische und bauliche Eignung der Anlage für diese Grenze wurde im Rahmen der Sichtprüfung nicht ermittelt.
+Am 20.12.2026 stimmten die abgelesenen Werte mit den früher dokumentierten Einstellungen überein. Der Soll-Grenzwert von 45 °C wurde abgelesen. Die hydraulische und bauliche Eignung der Anlage für diese Grenze wurde im Rahmen der Sichtprüfung nicht ermittelt.
 
 ## 5. Warmwasser und Zirkulation
 
@@ -206,6 +241,7 @@ Die angezeigten Menüeinträge hängen von den eingebundenen Komponenten und Sof
 | 20.12.2026 | Warmwasser und Zirkulation verglichen | Vier gespeicherte Abweichungen, die Zeitfenster sind noch offen |
 | 20.12.2026 | Hybrid-Infomenü geprüft | Wärmepumpe als aktiver Wärmeerzeuger ausgewiesen, Zählerstände dokumentiert |
 | 20.12.2026 | Aktuelle Dokumentation angelegt | Noch keine Korrektur der sechs gespeicherten Unterschiede bestätigt |
+| 24.12.2026 | HK2 – Betreiber bestätigt laufenden Test im Wohnzimmer | Heizen 22 → 23 °C, Absenken 21,5 → 20 °C. Kurve 30/45 °C und maximaler Vorlauf 45 °C beibehalten. Gültig bis zur nächsten bestätigten Änderung. Nachtvorlauf noch offen. |
 
 Bei späteren Änderungen Datum, vorherigen Wert, neuen Wert, Grund und anschließenden Fotobeleg in diesem Protokoll ergänzen. Zählerstände für Strom, Wärme und Betriebsstunden mit ihrem Ablesedatum aufnehmen. Für einen späteren Vergleich sollten sie möglichst denselben Berichtszeitraum abdecken.
 

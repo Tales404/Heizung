@@ -1,10 +1,13 @@
 # Bosch CW 400 – Hybridheizung: öffentliches Erfahrungs- und Einstellungsprotokoll
 
-**Teststand vom 24.12.2026 · HK1 Heizkörper und HK2 Fußbodenheizung**
+**Aktuelle Einstellungen vom 25.12.2026 · vom Betreiber bestätigt**
 
-Für die Heizkörper ist **„Reduzierter Betrieb unter 5 °C“** als Test vereinbart. Zuletzt am Gerät abgelesen wurden 2 °C. Die Bestätigung der Umstellung steht aus. [Nachtbetrieb in Abschnitt 3](#3-heizkreis-1--heizkörper)
+| Heizkreis | Heizen | Absenken | Nachtbetrieb |
+|---|---|---|---|
+| [HK1 Heizkörper](#3-heizkreis-1--heizkörper) | 23 °C | 19 °C | 22:30–05:00 Uhr, reduzierter Betrieb unter **7 °C** gedämpfter Außentemperatur |
+| [HK2 Fußbodenheizung](#4-heizkreis-2--fußbodenheizung) | 23 °C | **21 °C** | 23:00–05:00 Uhr, reduzierter Betrieb |
 
-Für den Heizkreis „Fußboden“ gelten **23 °C Heizen und 20 °C Absenken**, bis der Betreiber eine neue Einstellung bestätigt. Der Test hat kein festes Enddatum. Bei künftigen Vergleichen diesen Stand verwenden und den früheren Fotovergleich als Verlauf erhalten. [Test und Messwerte in Abschnitt 4](#4-heizkreis-2--fußbodenheizung)
+Die beiden Änderungen vom 25.12.2026 gelten bis zur nächsten bestätigten Änderung. Die übrigen Werte und Schaltzeiten stammen aus dem letzten Abgleich. Der Stand vom 20.12.2026 bleibt als Vergleich erhalten.
 
 Diese Fallstudie erfasst den Vergleich früher dokumentierter Einstellungen mit einer Bestandsaufnahme am 20.12.2026 bei einer Anlage mit Bosch CW 400, zwei Heizkreisen und Wärmepumpe. Die früheren Werte dienen als Vergleichsstand. Das Datum der früheren Einstellung ist nicht überliefert. Die Bestandsaufnahme vom 20.12.2026 beruht auf Geräteanzeigen. Spätere Betreiberangaben sind separat datiert.
 
@@ -24,7 +27,7 @@ Referenzen zur Projektanbindung: [OpenAI – AGENTS.md in Codex](https://develop
 
 ## 1. Ergebnis und offene Entscheidungen
 
-Es wurden sechs Unterschiede bei gespeicherten Einstellungen festgestellt. Die Heizkurven und Heizzeitprogramme beider Heizkreise entsprechen dem früheren Stand. Die Wärmepumpe ist im Bosch-Hybridsystem eingebunden und wurde im Infomenü als aktiver Wärmeerzeuger ausgewiesen.
+Am 20.12.2026 wurden sechs Unterschiede bei gespeicherten Einstellungen festgestellt. Die Außentemperaturschwelle für HK1 entspricht seit dem 25.12. wieder der Referenz. Die Änderungen an HK2 sind in Abschnitt 4 dokumentiert. Die Heizkurven und Heizzeitprogramme beider Heizkreise entsprechen dem früheren Stand. Die Wärmepumpe ist im Bosch-Hybridsystem eingebunden und wurde im Infomenü als aktiver Wärmeerzeuger ausgewiesen.
 
 | Bereich | Einstellung | Früher | Am 20.12.2026 abgelesen |
 |---|---|---|---|
@@ -60,22 +63,20 @@ Die Ursache, der Zeitpunkt und die Person, die die Einstellungen verändert hat,
 
 ## 3. Heizkreis 1 – Heizkörper
 
-### Vereinbarter Test vom 24.12.2026
+### Aktuelle Nachtschwelle vom 25.12.2026
 
-Der Betreiber möchte die Schwelle für den reduzierten Nachtbetrieb von **2 auf 5 °C** anheben. Die ältere Zusammenfassung nennt 7 °C. Die 5 °C sind der vereinbarte Testwert. Als zuletzt am Gerät bestätigter Wert gelten bis zur Rückmeldung weiterhin 2 °C (Foto vom 20.12.2026).
+Der Betreiber bestätigt die Rückkehr zur ursprünglichen Einstellung **„Reduzierter Betrieb unter 7 °C“**. Am 20.12. waren 2 °C fotografiert. Den am 24.12. vereinbarten Zwischenschritt auf 5 °C hat der Betreiber am 25.12. rückblickend bestätigt. Das genaue Umschaltdatum auf 5 °C ist unbekannt.
 
-Im Automatikbetrieb gilt die Schwelle für HK1 täglich von **22:30 bis 05:00 Uhr**. Mit 5 °C würde der Regler je nach gedämpfter Außentemperatur so arbeiten:
+Die Schwelle gilt für Heizkreis 1 täglich von **22:30 bis 05:00 Uhr** im Automatikbetrieb. Für den Vergleich zählt die gedämpfte Außentemperatur.
 
-| Gedämpfte Außentemperatur nachts | Mit 2 °C bisher | Mit 5 °C im Test | Mit 7 °C früher |
+| Gedämpfte Außentemperatur nachts | 2 °C am 20.12. | 5 °C zwischenzeitlich | 7 °C ab 25.12. |
 |---|---|---|---|
 | Unter 2 °C | Reduziert | Reduziert | Reduziert |
-| Zwischen 2 und 5 °C | Heizpause | **Reduziert** | Reduziert |
-| Zwischen 5 und 7 °C | Heizpause | Heizpause | Reduziert |
+| Zwischen 2 und 5 °C | Heizpause | Reduziert | Reduziert |
+| Zwischen 5 und 7 °C | Heizpause | Heizpause | **Reduziert** |
 | Über 7 °C | Heizpause | Heizpause | Heizpause |
 
-Ziel ist, die Heizkörperräume in kühlen Nächten weniger auskühlen zu lassen. Im reduzierten Betrieb gilt der Raumsollwert 19 °C. Von 05:00 bis 22:30 Uhr gilt beim Heizen weiterhin 23 °C. Der Frostschutz greift separat. Die Schwelle gilt nur für die Heizkörper. Die separate Bivalenztemperatur des Hybridsystems liegt bei 10 °C (Abschnitt 7). [Bosch CW 400, Absenkarten, Seite 21](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=21)
-
-**Prüfung:** Unter Servicemenü → Einstellungen Heizung → Heizkreis 1 bei „Absenkart“ den Eintrag „Außen“ und bei „Reduzierter Betrieb unter“ den gespeicherten Wert ablesen. Nach Bestätigung die Morgentemperatur eines Heizkörperraums kurz vor 05:00 Uhr und nach Heizbeginn bei vergleichbaren Nächten mit 2 bis 5 °C Außentemperatur vergleichen.
+Im Vergleich zur 5-Grad-Einstellung können die Heizkörper jetzt auch zwischen 5 und 7 °C nachts mit einem Raumsollwert von 19 °C weiterheizen. Tagsüber gilt von 05:00 bis 22:30 Uhr der Heizwert 23 °C. Frostschutz und Bivalenztemperatur (10 °C) sind eigenständige Einstellungen. [Bosch CW 400, Absenkarten, Seite 21](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=21)
 
 ### Bestandsaufnahme vom 20.12.2026
 
@@ -97,23 +98,25 @@ Ziel ist, die Heizkörperräume in kühlen Nächten weniger auskühlen zu lassen
 | Zeitprogramm | 05:00–22:30 | Mo–So 05:00 Heizen / 22:30 Absenken | Entspricht, Wochenendzeiten bestätigt |
 | Art des Zeitprogramms | — | Niveaus (Temperaturstufen), Programm 1 aktiv | Ergänzend erfasst |
 
-**Auswirkung der beiden Abweichungen:** Die höhere eingestellte Raumtemperatur beeinflusst über die witterungsgeführte Heizkurve den benötigten Vorlauf. Die geänderte Außentemperaturschwelle führt in der Absenkphase bei gedämpften Außentemperaturen zwischen 2 und 7 °C tendenziell zu einer Heizpause, wo zuvor reduzierter Heizbetrieb vorgesehen war. Frostschutz bleibt separat eingestellt. Die gedämpfte Außentemperatur kann vom Momentanwert abweichen. [Bosch-Installationsanleitung CW 400, Abschnitte Heizkurve und Absenkarten](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf)
+**Auswirkung zum Ablesezeitpunkt am 20.12.2026:** Die höhere eingestellte Raumtemperatur beeinflusst über die witterungsgeführte Heizkurve den benötigten Vorlauf. Die geänderte Außentemperaturschwelle führt in der Absenkphase bei gedämpften Außentemperaturen zwischen 2 und 7 °C tendenziell zu einer Heizpause, wo zuvor reduzierter Heizbetrieb vorgesehen war. Frostschutz bleibt separat eingestellt. Die gedämpfte Außentemperatur kann vom Momentanwert abweichen. [Bosch-Installationsanleitung CW 400, Abschnitte Heizkurve und Absenkarten](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf)
 
 ## 4. Heizkreis 2 – Fußbodenheizung
 
-### Laufender Test vom 24.12.2026
+### Aktueller Test ab 25.12.2026
+
+Der Betreiber hat den Raumsollwert für die Nacht am 25.12. von 20 auf **21 °C** angehoben. Der am 24.12. bestätigte Test mit 23/20 °C ist damit beendet.
 
 Der Betreiber bestätigt beide eingestellten Raumsollwerte am Bosch. Das Heizprogramm und die Heizkurve gelten laut letztem Abgleich weiter. Der Versuch soll zeigen, ob das Wohnzimmer mit Fliesenboden und großer Fensterfront tagsüber warm genug wird und wie stark es nachts auskühlt.
 
-| Einstellung HK2 | Foto vom 20.12.2026 | Aktueller Teststand |
+| Einstellung HK2 | Foto vom 20.12.2026 | Test ab 25.12.2026 |
 |---|---|---|
 | Heizen, Mo–So 05:00–23:00 | 22 °C | **23 °C** |
-| Absenken, Mo–So 23:00–05:00 | 21,5 °C | **20 °C** |
+| Absenken, Mo–So 23:00–05:00 | 21,5 °C | **21 °C** |
 | Fußpunkt / Endpunkt | 30 / 45 °C | 30 / 45 °C |
 | Maximaler Vorlauf | 45 °C | 45 °C |
 | Absenkart | Reduzierter Betrieb | Reduzierter Betrieb |
 
-Die beiden Sollwerte liegen jetzt 3 K auseinander, zuvor waren es 0,5 K. Die tatsächliche nächtliche Abkühlung bleibt zu messen. Die diskutierte Variante 22,5 °C zum Heizen und 21,5 °C zum Absenken war ein Vorschlag. Der bestätigte Teststand bleibt auch nach dem ersten Testtag maßgeblich.
+Die Differenz zwischen Heizen und Absenken beträgt jetzt 2 K. Am 24.12. waren es 3 K, am 20.12. waren es 0,5 K. Die tatsächliche nächtliche Abkühlung bleibt zu messen. Die diskutierte Variante 22,5 °C zum Heizen und 21,5 °C zum Absenken war ein Vorschlag. Der bestätigte Teststand bleibt auch nach dem ersten Testtag maßgeblich.
 
 **Beobachtungen laut Betreiber.** Nach Heizbeginn gegen 10 Uhr stieg die Wohnzimmertemperatur zunächst auf 21,2 °C. Als bisherige Obergrenze wurden etwa 21,9 °C genannt. Der Boden fühlte sich lauwarm an. Die konkrete Einstellung am separaten Wandthermostat lag der Angabe zufolge bei 22 oder 23 °C. Der Bosch-Raumeinfluss war bei der Bestandsaufnahme aus. Der Sollwert am Regler verschiebt die Heizkurve, die tatsächliche Raumtemperatur kann davon abweichen.
 
@@ -122,15 +125,15 @@ Die beiden Sollwerte liegen jetzt 3 K auseinander, zuvor waren es 0,5 K. Die tat
 | Heizen bei 22 °C Raumsoll | 41 °C Soll | Ausgangswert laut Betreiber |
 | Heizen bei 23 °C Raumsoll | 43 °C Soll | Gemeldeter Anstieg um 2 K |
 | Während des Aufheizens | 41,0 → 41,5 → 41,6 °C | Ansteigende Anzeige laut Betreiber, als Vorlauf-Ist interpretiert |
-| Absenken bei 20 °C Raumsoll | **ca. 37 °C Soll** | Unbestätigte Schätzung bei gleicher gedämpfter Außentemperatur und gleicher Wirkung je Grad. Rechnung 43 − (23 − 20) × 2 = 37 °C. |
+| Früherer Test vom 24.12. mit 20 °C Absenksoll | **ca. 37 °C Soll** | Unbestätigte Schätzung bei gleicher gedämpfter Außentemperatur und gleicher Wirkung je Grad. Rechnung 43 − (23 − 20) × 2 = 37 °C. |
 
-Die Schätzung beruht auf einem einzigen beobachteten Temperaturschritt. Außentemperatur und tatsächlicher Nachtvorlauf zum Test fehlen. Die Heizkurve 30/45 °C allein liefert keinen festen Nachtwert.
+Für den aktuellen Absenksollwert von 21 °C steht die Ablesung des Nachtvorlaufs aus. Die frühere 37-°C-Schätzung bezog sich allein auf 20 °C Raumsoll und beruhte auf einem einzigen beobachteten Temperaturschritt. Außentemperatur und tatsächlicher Nachtvorlauf zum Test fehlen. Die Heizkurve 30/45 °C allein liefert keinen festen Nachtwert.
 
 **Zwischenablesung am 24.12.2026.** Der CW 400 zeigte im Heizbetrieb bei 23 °C Raumsoll einen Vorlauf-Sollwert von 0 °C und 38 °C Ist. Das Folgefoto belegt Warmwasservorrang (WW-Vor.), Pumpe aus und Mischer 0 %. Diese Heizpause ist getrennt von der Nachtabsenkung zu bewerten. [Bosch CW 400, Pumpenstatus auf Seite 28](https://bosch-de-de.boschhc-documents.com/download/file/file/6721854423.pdf#page=28)
 
 **Auswertung beim nächsten Ablesen**
 
-1. Nach 23 Uhr unter Servicemenü → Diagnose → Monitorwerte → Heizkreis 2 den Status „Absenken“, den Raum-Sollwert 20 °C sowie Vorlauf-Soll und Vorlauf-Ist prüfen. Uhrzeit und Außentemperatur mit erfassen.
+1. Nach 23 Uhr unter Servicemenü → Diagnose → Monitorwerte → Heizkreis 2 den Status „Absenken“, den Raum-Sollwert 21 °C sowie Vorlauf-Soll und Vorlauf-Ist prüfen. Uhrzeit und Außentemperatur mit erfassen.
 2. Wohnzimmer- und Außentemperatur kurz vor 05:00 Uhr, gegen 10 Uhr und am späten Nachmittag vergleichen. Dazu den Sollwert am Wandthermostat und die Temperaturen der übrigen Räume mit Fußbodenheizung aufschreiben.
 3. Bleibt allein das Wohnzimmer bei anhaltender Wärmeanforderung zu kühl, die Durchflüsse der Wohnzimmerkreise in l/min, Vor- und Rücklauf am Verteiler sowie die Fliesentemperatur in der Raummitte und vor der Fensterfront erfassen. Ob die Heizkurve angepasst werden sollte, bleibt bis zum Vergleich offen.
 
@@ -275,10 +278,12 @@ Die angezeigten Menüeinträge hängen von den eingebundenen Komponenten und Sof
 | 20.12.2026 | Hybrid-Infomenü geprüft | Wärmepumpe als aktiver Wärmeerzeuger ausgewiesen, Zählerstände dokumentiert |
 | 20.12.2026 | Aktuelle Dokumentation angelegt | Noch keine Korrektur der sechs gespeicherten Unterschiede bestätigt |
 | 24.12.2026 | HK2 – Betreiber bestätigt laufenden Test im Wohnzimmer | Heizen 22 → 23 °C, Absenken 21,5 → 20 °C. Kurve 30/45 °C und maximaler Vorlauf 45 °C beibehalten. Gültig bis zur nächsten bestätigten Änderung. Nachtvorlauf noch offen. |
-| 24.12.2026 | HK1 – Nachtabsenkung als Test vereinbart | „Reduzierter Betrieb unter“ von 2 auf 5 °C geplant, um die nächtliche Auskühlung zu verringern. Bestätigung am Gerät offen. |
+| 24.12.2026 | HK1 – Nachtabsenkung als Test vereinbart | „Reduzierter Betrieb unter“ von 2 auf 5 °C geplant, um die nächtliche Auskühlung zu verringern. Am 25.12. rückblickend bestätigt und durch 7 °C ersetzt. |
 | 24.12.2026 | HK2 – Warmwasservorrang beobachtet | Vorlauf-Soll 0 °C, Ist 38 °C, Raumsoll 23 °C, Status Heizen. Folgefoto zeigt Pumpe aus, Pumpenstatus WW-Vor. und Mischer 0 %. Wiederanlauf nach der Speicherladung offen. |
 | 24.12.2026 | Servicemenü → Einstellungen Hybrid abgelesen | Parallel, Bivalenztemperatur 10 °C, Warmwasser Komfort. Geräuscharmer Betrieb als Untermenü vorhanden. Erstablesung, keine Umstellung belegt. |
 | 24.12.2026 | Hybrid → Geräuscharmer Betrieb geprüft | Betriebsart Aus. Keine zeitgesteuerte Drosselung oder Abschaltung der Wärmepumpe über diese Funktion. Erstablesung, keine Änderung vorgenommen. |
+| 25.12.2026 | HK1 – Betreiber bestätigt Rückkehr zur ursprünglichen Außentemperaturschwelle | „Reduzierter Betrieb unter“ von 5 auf 7 °C. Der Betreiber bestätigt auch den Zwischenschritt von 2 auf 5 °C. |
+| 25.12.2026 | HK2 – Betreiber bestätigt geringere Nachtabsenkung | Raumsollwert Absenken von 20 auf 21 °C. Heizen bleibt bei 23 °C. Die Differenz sinkt von 3 auf 2 K. |
 
 Bei späteren Änderungen Datum, vorherigen Wert, neuen Wert, Grund und anschließenden Fotobeleg in diesem Protokoll ergänzen. Zählerstände für Strom, Wärme und Betriebsstunden mit ihrem Ablesedatum aufnehmen. Für einen späteren Vergleich sollten sie möglichst denselben Berichtszeitraum abdecken.
 
